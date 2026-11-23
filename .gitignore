@@ -1,5 +1,6 @@
 # Data & generated outputs (data lives in S3: samruddhi-hlp-backup)
 data/
+#!data/q2q3_api_cache/
 outputs/
 
 # Python / Jupyter
