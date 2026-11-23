@@ -1,6 +1,5 @@
-# Data & generated outputs (data lives in S3: samruddhi-hlp-backup)
+# Data (lives in S3: samruddhi-hlp-backup)
 data/
-outputs/
 
 # Python / Jupyter
 .venv/
