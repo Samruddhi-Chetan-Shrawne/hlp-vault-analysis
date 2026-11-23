@@ -1,0 +1,15 @@
+# Data & generated outputs (data lives in S3: samruddhi-hlp-backup)
+data/
+outputs/
+
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# OS cruft
+.DS_Store
+Thumbs.db
